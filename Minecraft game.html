@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Blockbound - Seven Realms</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    
+    <body>
+        
+        <header>
+            <h1>BLOCKBOUND</h1>
+            <p>The Seven Realms</p>
+        </header>
+        
+        <div id="game-container">
+            
+            <div id="hud">
+                <div id="health">
+                    Health: <span id="health-value">100</span>
+                </div>
+                
+                <div id="level">
+                    Level: <span id="level-value">1</span>/7
+                </div>
+                
+                <div id="realm">
+                    The Overworld
+                </div>
+            </div>
+            
+            <canvas id="gameCanvas" width="1000" height="500">
+            </canvas>
+            
+            <div id="inventory">
+                <div class="slot">1. Sword</div>
+                <div class="slot">2. Pickaxe</div>
+                <div class="slot">3. Wood</div>
+                <div class="slot">4. Stone</div>
+                <div class="slot">5. Dirt</div>
+                <div class="slot">6. Iron</div>
+                <div class="slot">7. Food</div>
+            </div>
+            
+            <div id="progression">
+                <span>1. Overworld</span>
+                <span>2. Caves</span>
+                <span>3. Desert</span>
+                <span>4. Mountains</span>
+                <span>5. Jungle</span>
+                <span>6. Inferno</span>
+                <span>7. Void</span>
+            </div>
+            
+            <div id="controls">
+                <p>A / D - Move | Space - Jump</p>
+                <p>Left Click - Mine | Right Click - Build</p>
+                <p>E - Inventory | C - Craft</p>
+            </div>
+            
+            <button id="restart">Restart Game</button>
+            
+        </div>
+        
+        <script src="game.js"></script>
+        
+    </body>
+</html>
