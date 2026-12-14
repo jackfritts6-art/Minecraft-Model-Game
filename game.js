@@ -20,7 +20,6 @@ const stages=[...document.querySelectorAll('#progression span')];
 const msg=document.createElement('div'); msg.id='game-message'; msg.setAttribute('aria-live','polite'); document.getElementById('hud').after(msg);
 const instructions=document.getElementById('controls');
 instructions.innerHTML='<p>A / D or arrows: move · Space: jump · 1–7: select item</p><p>Left click: mine with pickaxe / attack with sword · Right click: build with selected block</p><p>C: craft a stronger sword (2 wood + 2 stone) · E: inventory · F: eat food · Creepers chase nearby players. Mine enough blocks, then enter the portal above ground.</p>';
-const review=document.createElement('a'); review.href='game-review.html'; review.textContent='Read game analysis'; review.className='review-link'; review.id='review-link'; document.getElementById('restart').after(review);
 const touch=document.createElement('div'); touch.id='touch-controls'; instructions.after(touch);
 function holdButton(label,key){const b=document.createElement('button');b.textContent=label;touch.append(b);b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);press(key);});for(const type of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(type,()=>keys.delete(key));}
 holdButton('◀ Left','a');holdButton('Jump',' ');holdButton('Right ▶','d');
