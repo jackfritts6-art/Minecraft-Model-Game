@@ -13,7 +13,12 @@ main { max-width: 850px; margin: auto; padding: 24px; }
 section { background: white; padding: 18px 24px; margin-bottom: 18px; border: 1px solid #ced8c8; border-radius: 6px; }
 h2 { color: #29482c; }
 a { color: #205c35; }
-footer { padding: 20px; text-align: center; }
+footer { background: #203d27; color: #f2f4ed; padding: 28px 24px; }
+.credits { max-width: 850px; margin: auto; display: flex; flex-wrap: wrap; gap: 24px 36px; }
+.credits > div { flex: 1 1 290px; min-width: 0; }
+.credits p { margin: 10px 0 0; font-size: .95rem; }
+.credit-label { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 5px; background: #f2f4ed; color: #203d27; font-size: .9rem; font-weight: bold; }
+.credit-label img { display: block; }
 </style>
 </head>
 <body>
@@ -57,6 +62,17 @@ footer { padding: 20px; text-align: center; }
 <p><a href="https://kumu.io/-/1345322#map-p8NEohWc">Open my Minecraft Kumu network</a> | <a href="https://docs.google.com/spreadsheets/d/1yUPsmMfHXg6oIS0qrAcVyoModsBAtvcQDfhvnRgybdY/edit">View network spreadsheet</a></p>
 </section>
 </main>
-<footer>Jack Fritts · DIGIT 100</footer>
+<footer aria-label="License and project credits">
+  <div class="credits">
+    <div>
+      <a class="credit-label" rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0 <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" width="21" height="21"> <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" width="21" height="21"> <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" width="21" height="21"> <img src="https://mirrors.creativecommons.org/presskit/icons/nd.svg" alt="" width="21" height="21"></a>
+      <p>© 2026 Jack Fritts · DIGIT 100<br>This license applies only to my original review text. It excludes game code, artwork and third-party material.</p>
+    </div>
+    <div>
+      <span class="credit-label">AI support · Brainstorming</span>
+      <p>I used ChatGPT to brainstorm ideas for my seven-level Minecraft-inspired game.</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
